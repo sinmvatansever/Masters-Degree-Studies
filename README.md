@@ -1,3 +1,6 @@
+<img width="2500" height="2000" alt="img_query_3" src="https://github.com/user-attachments/assets/4f648250-7dcc-4605-9539-ac82094aa24c" />
+<img width="2500" height="2000" alt="img_query_2" src="https://github.com/user-attachments/assets/221a8572-48eb-4383-b426-73c471c42b21" />
+<img width="2500" height="2000" alt="img_query_1" src="https://github.com/user-attachments/assets/dc7019c6-c7f2-41cf-8cf8-52aec04d2a5e" />
 This project consists of applying a traditional computer vision approach for detecting
 objects without relying on modern deep-learning techniques. The developed algorithm
 focuses on feature matching to find and locate objects across multiple query images,
